@@ -3,6 +3,7 @@
 ## 关于提问前，建议阅读一下这篇文章
 [提问的智慧](https://github.com/tvvocold/How-To-Ask-Questions-The-Smart-Way)
 
+## 问题解答
 
 ### 1. 关于多租户（多工作空间）问题
 这个需要dify授权才可以，所以**dify-plus没有开发多租户**的功能，如有需要，需要自行找dify官方授权哦～
