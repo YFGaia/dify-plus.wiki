@@ -15,7 +15,7 @@ docker compose ps
 ```
 4. 访问：http://127.0.0.1/install   初始化 dify 的管理员帐号（即第一个帐号）
 
-![image](https://github.com/user-attachments/assets/935ca3e1-a9b8-4e86-b65a-e4ed350e2d6a)
+![image](https://github.com/user-attachments/assets/b544b884-2d0e-4313-8650-e2e102c5a0a4)
 
 5. 验证是否初始化帐号成功，登录试试看
 
@@ -27,5 +27,6 @@ docker compose ps
 
 8. 使用刚才dify初始化帐号进行登录，帐号密码一样
 
-![image](https://github.com/user-attachments/assets/edc4ebf4-2e9b-4d81-9b3f-b45fa8cdbbe9)
+![image](https://github.com/user-attachments/assets/92b82c1d-97cd-401f-ba5b-a3e91359409a)
+
 
