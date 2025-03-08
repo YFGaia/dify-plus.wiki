@@ -7,8 +7,9 @@ git clone git@github.com:YFGaia/dify-plus.git
 ```shell
 cd dify-plus/docker
 docker-compose -f docker-compose.dify-plus.yaml up -d
-
 ```
+备注：说明：该文件是从原dify项目精简而来，只保留了最小需要启动的服务，其他服务自行按需调整哦～
+
 3. 检查是否启动正常
 ```
 docker compose ps
