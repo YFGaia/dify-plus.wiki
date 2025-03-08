@@ -1,4 +1,4 @@
-## Docker
+## Docker Compose
 1. 克隆项目
 ```shell
 git clone git@github.com:YFGaia/dify-plus.git
