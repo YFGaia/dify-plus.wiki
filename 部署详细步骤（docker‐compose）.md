@@ -19,7 +19,8 @@ docker compose ps
 
 5. 验证是否初始化帐号成功，登录试试看
 
-![image](https://github.com/user-attachments/assets/2e7679d0-49e6-4ce1-bb14-64cd9107514f)
+![image](https://github.com/user-attachments/assets/8afb720a-4b7f-4aca-9d67-db4c98c04d8d)
+
 
 7. 管理中心初始化：http://127.0.0.1:8081/#/init
 
