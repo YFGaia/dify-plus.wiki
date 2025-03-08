@@ -25,4 +25,7 @@ docker compose ps
 
 ![image](https://github.com/user-attachments/assets/07936dab-9dac-4055-bbf6-e58e90d562d6)
 
-8. 
+8. 使用刚才dify初始化帐号进行登录，帐号密码一样
+
+![image](https://github.com/user-attachments/assets/edc4ebf4-2e9b-4d81-9b3f-b45fa8cdbbe9)
+
