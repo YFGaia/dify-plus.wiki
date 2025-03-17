@@ -40,3 +40,21 @@ admin-server的pgsql不需要手动修改配置，而是在管理中心的初始
 gaia:
     url: http://api:5001
 ```
+
+### 6. 如何配置 https 参考
+docker-compose 的Nginx部分，修改实际的证书名进去即可
+
+<img width="858" alt="image" src="https://github.com/user-attachments/assets/37f909e7-373d-46da-ad02-853ac8c230b4" />
+
+默认是禁用了https的，也需要改下变量
+
+<img width="859" alt="image" src="https://github.com/user-attachments/assets/2f541a79-cf90-4e22-91de-a4d8dd70e354" />
+
+![image](https://github.com/user-attachments/assets/5bc857b4-ebe7-4003-b250-abe55029406b)
+
+
+使用 2048 位 密钥
+
+建议不要使用自签名证书，很多云平台都有免费的https证书可以申请
+
+
