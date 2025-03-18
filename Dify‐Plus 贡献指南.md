@@ -97,6 +97,7 @@ Dify-Plus 由后端和前端和管理中心后端和管理中心前端组成。
     
 *   访问管理中心：打开浏览器并访问 http://localhost:8081（默认或您自定义的 URL 和端口）。
     
+如果遇到问题，可以查看我们的 [Q&A](https://github.com/YFGaia/dify-plus/wiki/Q&A)，或者查看dify官方的[本地部署常见问题](https://docs.dify.ai/zh-hans/learn-more/faq/install-faq)
 
 现在您应该看到 Dify-Plus 正在运行。
 
