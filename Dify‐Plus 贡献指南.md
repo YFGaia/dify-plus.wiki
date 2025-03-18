@@ -89,6 +89,10 @@ Dify-Plus 由后端和前端和管理中心后端和管理中心前端组成。
 
 [部署详细步骤（docker‐compose）](https://github.com/YFGaia/dify-plus/wiki/%E9%83%A8%E7%BD%B2%E8%AF%A6%E7%BB%86%E6%AD%A5%E9%AA%A4%EF%BC%88docker%E2%80%90compose%EF%BC%89)
 
+    
+如果遇到问题，可以查看我们的 [Q&A](https://github.com/YFGaia/dify-plus/wiki/Q&A)，或者查看dify官方的[本地部署常见问题](https://docs.dify.ai/zh-hans/learn-more/faq/install-faq)
+
+
 ### 5. 在浏览器中访问 Dify-Plus
 
 为了验证您的设置
@@ -96,8 +100,6 @@ Dify-Plus 由后端和前端和管理中心后端和管理中心前端组成。
 *   访问 dify： 打开浏览器并访问 [http://localhost:3000](http://localhost:3000)（默认或您自定义的 URL 和端口）。
     
 *   访问管理中心：打开浏览器并访问 http://localhost:8081（默认或您自定义的 URL 和端口）。
-    
-如果遇到问题，可以查看我们的 [Q&A](https://github.com/YFGaia/dify-plus/wiki/Q&A)，或者查看dify官方的[本地部署常见问题](https://docs.dify.ai/zh-hans/learn-more/faq/install-faq)
 
 现在您应该看到 Dify-Plus 正在运行。
 
