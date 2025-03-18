@@ -156,15 +156,15 @@ Dify-Plus 的后端使用 Python 编写，使用 [Flask](https://flask.palle
 └── utils                 // 共享的实用函数
 ```
 
-## 管理中心
+### 管理中心
 
 是基于 [gin-vue-admin](https://gin-vue-admin.com/guide/introduce/project.html) 进行开发的
 
-### 后端
+#### 后端
 
 详见：[https://gin-vue-admin.com/guide/server/](https://gin-vue-admin.com/guide/server/)
 
-### 前端
+#### 前端
 
 详见：[https://gin-vue-admin.com/guide/web/](https://gin-vue-admin.com/guide/web/)
 
