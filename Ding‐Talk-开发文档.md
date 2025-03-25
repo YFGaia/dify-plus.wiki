@@ -1,6 +1,6 @@
-## 更新代码
+## 1. 更新代码
 
-## 管理后台插入菜单和api权限
+## 2. 管理后台插入菜单和api权限
 
 ```sql
 --  钉钉登录菜单数据，要手动插入
@@ -12,6 +12,6 @@ INSERT INTO "public"."sys_apis" ("id", "created_at", "updated_at", "deleted_at",
 INSERT INTO "public"."sys_apis" ("id", "created_at", "updated_at", "deleted_at", "path", "description", "api_group", "method") VALUES (136, '2025-03-19 11:04:42.052835+08', '2025-03-19 11:04:42.052835+08', NULL, '/gaia/system/dingtalk', '获取钉钉系统配置', '应用集成配置', 'GET');
 ```
 
-## 分配权限
+## 3. 分配权限
 
 ## 参考使用文档进行配置
