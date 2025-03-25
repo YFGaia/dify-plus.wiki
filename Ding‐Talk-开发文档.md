@@ -14,4 +14,4 @@ INSERT INTO "public"."sys_apis" ("id", "created_at", "updated_at", "deleted_at",
 
 ## 3. 分配权限
 
-## 参考使用文档进行配置
+## 4. [参考使用文档](https://github.com/YFGaia/dify-plus/wiki/Ding%E2%80%90Talk-%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3)进行配置
