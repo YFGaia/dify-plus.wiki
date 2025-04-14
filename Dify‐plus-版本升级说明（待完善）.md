@@ -2,4 +2,4 @@
 
 迁移原来的数据插件和模型数据，参考如下
 
-https://github.com/langgenius/dify/releases/tag/1.0.0
+https://docs.dify.ai/zh-hans/development/migration/migrate-to-v1
