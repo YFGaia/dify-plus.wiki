@@ -20,11 +20,11 @@
 
 
 ## 如何版本升级
-### 非插件版本 👉 插件版本
+### ⬆️ 非插件版本 👉 插件版本
 
 详情官方文档：https://docs.dify.ai/zh-hans/development/migration/migrate-to-v1
 
-### 0.0.7（基于dify 0.15.3版本） 👉 1.2.0（基于dify 1.2.0版本）
+### ⬆️ 0.0.7（基于dify 0.15.3版本） 👉 1.2.0（基于dify 1.2.0版本）
 当你处于 dify-plus-0.0.7版本时，你当前数据库迁移版本：`588f1696997b`，需要手动更新一下正确的迁移版本
 
 - 如何执行（本地搭建pgsql）
@@ -47,7 +47,7 @@ docker ps --filter "ancestor=postgres:15-alpine" --format "{{.ID}}" | xargs -I {
 然后其他升级就按照[dify官方插件版本的升级步骤](https://docs.dify.ai/zh-hans/development/migration/migrate-to-v1)就可以了
 
 
-### 1.0.0-beta（基于dify 1.1.3 版本） 👉 1.2.0（基于dify 1.2.0版本）
+### ⬆️ 1.0.0-beta（基于dify 1.1.3 版本） 👉 1.2.0（基于dify 1.2.0版本）
 待补充
 
 ## 正式环境升级建议
