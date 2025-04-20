@@ -17,9 +17,9 @@
 详情官方文档：https://docs.dify.ai/zh-hans/development/migration/migrate-to-v1
 
 ### 0.0.7（基于dify 0.15.3版本） 👉 1.2.0（基于dify 1.2.0版本）
-当你处于 dify-plus-0.0.7版本时，你当前数据库迁移版本：`588f1696997b`
+当你处于 dify-plus-0.0.7版本时，你当前数据库迁移版本：`588f1696997b`，需要手动更新一下正确的迁移版本
 
-如何执行（本地搭建pgsql）
+- 如何执行（本地搭建pgsql）
 ```sql
 -- 查询当前数据库迁移版本
 SELECT * FROM public.alembic_version;
@@ -27,12 +27,12 @@ SELECT * FROM public.alembic_version;
 UPDATE public.alembic_version SET version_num = 'a91b476a53de' WHERE version_num = '588f1696997b'；
 ```
 
-如何执行（docker环境）
+- 如何执行（docker环境）
 ```shell
 ## 查询当前迁移版本
 docker ps --filter "ancestor=postgres:15-alpine" --format "{{.ID}}" | xargs -I {} docker exec {} psql -U postgres -d dify -c "SELECT * FROM public.alembic_version;"
 
-## 确认hash等于`588f1696997b`，再执行更新
+## 确认当前迁移版本等于`588f1696997b`，再执行更新
 docker ps --filter "ancestor=postgres:15-alpine" --format "{{.ID}}" | xargs -I {} docker exec {} psql -U postgres -d dify -c "UPDATE public.alembic_version SET version_num = 'a91b476a53de' WHERE version_num = '588f1696997b'"
 ```
 
