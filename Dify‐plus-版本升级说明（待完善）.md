@@ -8,6 +8,7 @@
 
 **😭 会导致什么**：dify-plus老版本升级数据库迁移时处于一个不存在的hash（因为原来的被我挪到extend_db去做单独管理了），导致执行 `flask db upgrade` 失败，升级数据库不成功，如下
 ```shell
+-- api报错信息
 2025-04-20 11:57:53 Preparing database migration...
 2025-04-20 11:57:53 Starting database migration.
 2025-04-20 11:57:53 INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
