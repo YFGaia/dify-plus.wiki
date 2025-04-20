@@ -6,7 +6,14 @@
 
 **❓ 为什么这样做**：这样不会每次跟dify的数据库升级迭代产生冲突
 
-**😭 会导致什么**：dify-plus老版本升级数据库迁移时处于一个不存在的hash（因为原来的被我挪到extend_db去做单独管理了），导致执行 `flask db upgrade` 失败，升级数据库不成功
+**😭 会导致什么**：dify-plus老版本升级数据库迁移时处于一个不存在的hash（因为原来的被我挪到extend_db去做单独管理了），导致执行 `flask db upgrade` 失败，升级数据库不成功，如下
+```shell
+2025-04-20 11:57:53 Preparing database migration...
+2025-04-20 11:57:53 Starting database migration.
+2025-04-20 11:57:53 INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+2025-04-20 11:57:53 INFO  [alembic.runtime.migration] Will assume transactional DDL.
+2025-04-20 11:57:53 ERROR [flask_migrate] Error: Can't locate revision identified by '588f1696997b'
+```
 
 **🔧 怎么解决**：重置一下 `alembic_version` 的哈希，再进行升级即可
 
