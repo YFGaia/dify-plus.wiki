@@ -18,14 +18,25 @@
 
 ### 0.0.7（基于dify 0.15.3版本） 👉 1.2.0（基于dify 1.2.0版本）
 当你处于 dify-plus-0.0.7版本时，你当前数据库迁移版本：`588f1696997b`
+
+如何执行（本地搭建pgsql）
 ```sql
--- 查询确认一下
-SELECT * FROM "public"."alembic_version" LIMIT 1
-
--- 确认没问题
-
+-- 查询当前数据库迁移版本
+SELECT * FROM public.alembic_version;
+-- 更新到正确的版本
+UPDATE public.alembic_version SET version_num = 'a91b476a53de' WHERE version_num = '588f1696997b'；
 ```
 
+如何执行（docker环境）
+```shell
+## 查询当前迁移版本
+docker ps --filter "ancestor=postgres:15-alpine" --format "{{.ID}}" | xargs -I {} docker exec {} psql -U postgres -d dify -c "SELECT * FROM public.alembic_version;"
+
+## 确认hash等于`588f1696997b`，再执行更新
+docker ps --filter "ancestor=postgres:15-alpine" --format "{{.ID}}" | xargs -I {} docker exec {} psql -U postgres -d dify -c "UPDATE public.alembic_version SET version_num = 'a91b476a53de' WHERE version_num = '588f1696997b'"
+```
+
+然后其他升级就按照[dify官方插件版本的升级步骤](https://docs.dify.ai/zh-hans/development/migration/migrate-to-v1)就可以了
 
 
 ### 1.0.0-beta（基于dify 1.1.3 版本） 👉 1.2.0（基于dify 1.2.0版本）
