@@ -1,4 +1,4 @@
-## 删除表数据
+## 1. 删除表数据
 ```
 sys_user_global_codes
 app_request_tests_extend
@@ -32,7 +32,7 @@ sys_ignore_apis
 sys_apis
 ```
 
-## 配置文件的pgsql配置重置为空
+## 2. 配置文件的pgsql配置重置为空
 ```yaml
 
 pgsql:
@@ -50,3 +50,7 @@ pgsql:
     singular: false
     log-zap: false
 ```
+
+## 3. 重启admin-server
+
+## 4. 重新走一遍管理中心admin的初始化数据流程
