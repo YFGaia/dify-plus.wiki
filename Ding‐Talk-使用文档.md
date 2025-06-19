@@ -35,3 +35,10 @@
 ### 步骤六：回到系统主页进行登录
 
 ![image](https://github.com/user-attachments/assets/86552003-4097-43d2-947d-411f90620046)
+
+## 备注：如果是docker部署，还需要修改web这两个参数
+```
+CONSOLE_API_URL: ${CONSOLE_API_URL:-http://127.0.0.1}
+APP_API_URL: ${APP_API_URL:-http://127.0.0.1}
+```
+改成你自己的域名
