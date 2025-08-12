@@ -23,7 +23,7 @@ docker compose ps
 ![image](https://github.com/user-attachments/assets/8afb720a-4b7f-4aca-9d67-db4c98c04d8d)
 
 
-7. 管理中心初始化：http://127.0.0.1:8081/#/init
+7. 管理中心初始化：http://127.0.0.1/admin/init
 
 ![image](https://github.com/user-attachments/assets/07936dab-9dac-4055-bbf6-e58e90d562d6)
 
