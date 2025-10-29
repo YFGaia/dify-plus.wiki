@@ -5,7 +5,7 @@
 - [Casdoor 公共 API 文档](https://casdoor.org/zh/docs/basic/public-api/)
 
 ## 配置步骤
-<img width="1256" height="872" alt="image" src="https://github.com/user-attachments/assets/4620a4f2-16f8-4f06-a377-199adc4fe76b" />
+<img width="1256" alt="image" src="https://github.com/user-attachments/assets/4620a4f2-16f8-4f06-a377-199adc4fe76b" />
 
 ### 1. OAuth2 服务器地址配置
 
