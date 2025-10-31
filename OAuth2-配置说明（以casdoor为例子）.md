@@ -27,8 +27,13 @@ http://127.0.0.1:8000
 
 **完整授权 URL 示例**：
 ```
-http://127.0.0.1:8000/login/oauth/authorize?state=STATE&silentSignin=1
+http://127.0.0.1:8000/login/oauth/authorize?application={应用名}&organization={组织名}&state=STATE&silentSignin=1
 ```
+> 💡 **提示**：应用名 和 组织名 仅Casdoor可用，提取相关的应用名或组织名可以在
+http://127.0.0.1:8000/applications
+下点击具体的应用
+
+> * 例如http://127.0.0.1:8000/applications/built-in/app-built-in那么, 应用名为: app-built-in, 组织名为: built-in
 
 ### 3. Scope 配置
 
@@ -134,21 +139,33 @@ http://127.0.0.1:8000/api/userinfo
 
 ```yaml
 OAuth2 服务器地址: http://127.0.0.1:8000
-授权页面地址: /login/oauth/authorize?state=STATE&silentSignin=1
+
+授权页面地址: /login/oauth/authorize?state=STATE&silentSignin=1&application=application_1znt2f&organization=organization_hmujgm
+
 获取 Token URL: /api/login/oauth/access_token
+
 Scope: openid profile email
+
 令牌端点认证方式: client_secret_post
+
 获取用户信息 URL: /api/userinfo
+
 OIDC 发现配置 URL (.well-known): 未配置
+
 退出登录回调 URL: /api/logout
 
 用户信息映射:
+
   用户名字段: name
+
   邮箱字段: email
+
   用户唯一标识字段: phone
 
 客户端凭据:
+
   Client ID: <您的 Client ID>
+
   Client Secret: <您的 Client Secret>
 ```
 
